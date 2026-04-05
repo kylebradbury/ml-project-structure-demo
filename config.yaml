@@ -8,6 +8,12 @@ dataprocesseddirectory: data/processed/
 # MODELS
 modelpath: models/model.pkl
 
+# EARLY STOPPING
+# Number of rounds to wait for improvement before stopping
+early_stopping_rounds: 10
+# Number of cross-validation folds
+cv: 5
+
 # RESULTS
 resultsrawpath: results/results_raw.pkl
 resultsevaluatedpath: results/results_evaluated.pkl

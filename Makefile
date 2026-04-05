@@ -26,7 +26,11 @@ visualize:
 	python -m src.visualization.visualize
 
 # Run all: RUNS ALL SCRIPTS - DEFAULT
-all: download preprocess train test evaluate visualize
+all: download preprocess train test evaluate visualize test-e2e
+
+# Run end-to-end test
+test-e2e:
+	python -m tests.test_end_to_end
 
 #---------------------------------------------------
 # Cleaning folders
